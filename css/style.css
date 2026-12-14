@@ -1233,22 +1233,91 @@ body.section-switching.up .animation-block{
     }
 }
 
-/* Profile portrait */
+/* Portrait framing */
+.portrait-frame{
+    position:relative;
+    isolation:isolate;
+    width:188px;
+    padding:8px;
+    margin:0 auto 28px;
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:28px;
+    background:linear-gradient(145deg,#565656,#171717 58%,#303030);
+    box-shadow:0 28px 48px rgba(0,0,0,.6),0 8px 18px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.25);
+}
+.portrait-frame:before{
+    content:'';
+    position:absolute;
+    inset:-36px;
+    z-index:-1;
+    border-radius:50%;
+    background:radial-gradient(ellipse at 50% 40%,rgba(255,255,255,.1),transparent 68%);
+    pointer-events:none;
+}
 .intro-portrait{
     display:block;
-    width:160px;
-    height:160px;
+    width:100%;
+    height:auto;
+    aspect-ratio:1;
     object-fit:cover;
-    border-radius:50%;
-    margin:0 auto 24px;
-    border:2px solid rgba(255,255,255,.7);
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.45);
 }
 @media(max-width:550px){
-    .intro-portrait{
-        width:112px;
-        height:112px;
-        margin-bottom:18px;
+    .portrait-frame{
+        width:148px;
+        padding:6px;
+        margin-bottom:22px;
+        border-radius:23px;
     }
+    .intro-portrait{
+        border-radius:16px;
+    }
+}
+/* Opening curtain: runs independently of scripts, images, and window.load. */
+.entry-curtain{
+    position:fixed;
+    inset:0;
+    z-index:9999;
+    pointer-events:none;
+    animation:entry-curtain-dismiss 0s linear .62s forwards;
+}
+.entry-curtain:before,
+.entry-curtain:after{
+    content:'';
+    position:absolute;
+    top:0;
+    bottom:0;
+    width:50.1%;
+    background:#151515;
+    animation-duration:.56s;
+    animation-delay:.04s;
+    animation-timing-function:cubic-bezier(.22,1,.36,1);
+    animation-fill-mode:both;
+}
+.entry-curtain:before{
+    left:0;
+    border-right:1px solid rgba(255,255,255,.08);
+    animation-name:entry-curtain-left;
+}
+.entry-curtain:after{
+    right:0;
+    border-left:1px solid rgba(255,255,255,.08);
+    animation-name:entry-curtain-right;
+}
+@keyframes entry-curtain-left{
+    from{transform:translateX(0);}
+    to{transform:translateX(-101%);}
+}
+@keyframes entry-curtain-right{
+    from{transform:translateX(0);}
+    to{transform:translateX(101%);}
+}
+@keyframes entry-curtain-dismiss{
+    to{visibility:hidden;}
+}
+@media(prefers-reduced-motion:reduce){
+    .entry-curtain{display:none;}
 }
 /* Keep wrapped portfolio filter links from overlapping. */
 .portfolio-filters{

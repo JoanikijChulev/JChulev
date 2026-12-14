@@ -16,7 +16,7 @@
     <link rel="stylesheet" type="text/css" href="css/ionicons.min.css" />
     <link rel="stylesheet" type="text/css" href="css/owl.carousel.css" />
     <link rel="stylesheet" type="text/css" href="css/magnific-popup.css" />
-    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <link rel="stylesheet" type="text/css" href="css/style.css?v=f6e6f2b2b806" />
 
     <!-- Inline Overrides -->
     <style>
@@ -102,6 +102,7 @@
     </style>
   </head>
   <body>
+    <div class="entry-curtain" aria-hidden="true"></div>
     <div class="main-content">
       <!-- Page Borders -->
       <div class="page-border border-left"></div>
@@ -151,7 +152,9 @@
             <div class="v-align">
               <div class="inner">
                 <div class="intro-text">
-                  <img class="intro-portrait" src="img/joanikij-chulev.jpg" alt="Joanikij Chulev" width="200" height="200" fetchpriority="high" />
+                  <div class="portrait-frame">
+                    <img class="intro-portrait" src="img/joanikij-chulev.jpg" alt="Joanikij Chulev" width="200" height="200" fetchpriority="high" />
+                  </div>
                   <h1>Chulev</h1>
                   <p>Joanikij</p>
                   <div class="intro-btns">
@@ -349,10 +352,10 @@
                   <div class="timeline-content">
                     <h4><a href="https://www.uni.lu/en/" target="_blank" rel="noopener noreferrer">University of Luxembourg</a></h4>
                     <em>
-                      <span>Doctoral Studies in Computer Science</span>
+                      <span>PhD in Computer Science</span>
                       <span>Current</span>
                     </em>
-                    <p>Conducting doctoral research in Computer Science at the University of Luxembourg.</p>
+                    <p>Conducting PhD research in Computer Science at the University of Luxembourg.</p>
                   </div>
                 </li>
                 <li>
@@ -628,9 +631,6 @@
                   <a href="#" data-group="papers">My Papers</a>
                 </li>
                 <li>
-                  <a href="#" data-group="scholarly">Interesting Scholarly Articles/Academia</a>
-                </li>
-                <li>
                   <a href="#" data-group="science">My Science Videos</a>
                 </li>
                 <li>
@@ -768,56 +768,7 @@
                     </a>
                   </div>
                 </li>
-                <li data-groups='["scholarly"]'>
-                  <div class="inner">
-                    <a href="https://arxiv.org/abs/2405.14458" target="_blank">
-                      <img src="img/portfolio/academia.jpg" alt />
-                      <div class="overlay">
-                        <span>YOLOv10: Real-Time End-to-End Object Detection</span>
-                      </div>
-                    </a>
-                  </div>
-                </li>
-                <li data-groups='["scholarly"]'>
-                  <div class="inner">
-                    <a href="https://arxiv.org/abs/2404.04799" target="_blank">
-                      <img src="img/portfolio/academia.jpg" alt />
-                      <div class="overlay">
-                        <span>Few-Shot Object Detection: Research Advances and Challenges</span>
-                      </div>
-                    </a>
-                  </div>
-                </li>
-                <li data-groups='["scholarly"]'>
-                  <div class="inner">
-                    <a href="https://arxiv.org/abs/2412.02611" target="_blank">
-                      <img src="img/portfolio/academia.jpg" alt />
-                      <div class="overlay">
-                        <span>AV-Odyssey Bench: Can Your Multimodal LLMs Really Understand Audio-Visual Information?</span>
-                      </div>
-                    </a>
-                  </div>
-                </li>
-                <li data-groups='["scholarly"]'>
-                  <div class="inner">
-                    <a href="https://link.springer.com/article/10.1007/s00138-025-01676-x" target="_blank">
-                      <img src="img/portfolio/academia.jpg" alt />
-                      <div class="overlay">
-                        <span>ViCap-AD: video caption-based weakly supervised video anomaly detection</span>
-                      </div>
-                    </a>
-                  </div>
-                </li>
-                <li data-groups='["scholarly"]'>
-                  <div class="inner">
-                    <a href="https://link.springer.com/article/10.1007/s11263-025-02418-2" target="_blank">
-                      <img src="img/portfolio/academia.jpg" alt />
-                      <div class="overlay">
-                        <span>NU-AIR: A Neuromorphic Urban Aerial Dataset for Detection and Localization of Pedestrians and Vehicles</span>
-                      </div>
-                    </a>
-                  </div>
-                </li>
+
                 <li data-groups='["science"]'>
                   <div class="inner">
                     <a href="https://www.youtube.com/watch?v=MgcwQeI17nU" target="_blank" rel="noopener noreferrer" title="Joanikij Chulev Sci" aria-label="Improving musical instrument classification with advanced machine learning techniques. Joanikij Chulev Sci">
@@ -850,78 +801,138 @@
                 </li>
                 <li data-groups='["djsets"]'>
                   <div class="inner">
-                    <a href="https://www.youtube.com/watch?v=k8FGRAJ9Sbg&t=23s" target="_blank">
-                      <img src="img/portfolio/music.jpg" alt />
+                    <a href="https://www.youtube.com/playlist?list=PLmFEp0jtDETxf3ii3eLXyvVIuN4CrKIpp" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Skies Over Yugoslavia EP" />
                       <div class="overlay">
-                        <span>HouseCast #1</span>
+                        <span>Skies Over Yugoslavia EP</span>
                       </div>
                     </a>
                   </div>
                 </li>
                 <li data-groups='["djsets"]'>
                   <div class="inner">
-                    <a href="https://www.youtube.com/watch?v=MDJfldLxJxE&t=3163s" target="_blank">
-                      <img src="img/portfolio/music.jpg" alt />
+                    <a href="https://www.youtube.com/playlist?list=PLmFEp0jtDETxB5XxkETxT7tacKVQbSTkg" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="The Groove in Principle EP" />
                       <div class="overlay">
-                        <span>HouseCast #2</span>
+                        <span>The Groove in Principle EP</span>
                       </div>
                     </a>
                   </div>
                 </li>
                 <li data-groups='["djsets"]'>
                   <div class="inner">
-                    <a href="https://www.youtube.com/watch?v=YSEZI2rrLuY&t=744s" target="_blank">
-                      <img src="img/portfolio/music.jpg" alt />
+                    <a href="https://www.youtube.com/watch?v=yWoygqeKxYc" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="HouseCast #8 – Live on Ibiza Stardust Radio" />
                       <div class="overlay">
-                        <span>HouseCast #3</span>
+                        <span>HouseCast #8 – Live on Ibiza Stardust Radio</span>
                       </div>
                     </a>
                   </div>
                 </li>
                 <li data-groups='["djsets"]'>
                   <div class="inner">
-                    <a href="https://www.youtube.com/watch?v=gCsVe1kOtEI&t=2069s" target="_blank">
-                      <img src="img/portfolio/music.jpg" alt />
+                    <a href="https://www.youtube.com/watch?v=nSK6XtPvUiY" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chulev - Na Vrhu Basa" />
                       <div class="overlay">
-                        <span>HouseCast #4</span>
+                        <span>Chulev - Na Vrhu Basa</span>
                       </div>
                     </a>
                   </div>
                 </li>
                 <li data-groups='["djsets"]'>
                   <div class="inner">
-                    <a href="https://www.youtube.com/watch?v=w1yy5408TzU&t=1698s" target="_blank">
-                      <img src="img/portfolio/music.jpg" alt />
+                    <a href="https://www.youtube.com/watch?v=4PS3ai3mqos" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chulev - House na Planine" />
                       <div class="overlay">
-                        <span>HouseCast #5</span>
+                        <span>Chulev - House na Planine</span>
                       </div>
                     </a>
                   </div>
                 </li>
                 <li data-groups='["djsets"]'>
                   <div class="inner">
-                    <a href="https://www.youtube.com/watch?v=mp9TGyV38sU&t=2007s" target="_blank">
-                      <img src="img/portfolio/music.jpg" alt />
+                    <a href="https://www.youtube.com/watch?v=OHfhtbvF-Vo" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Ne sum Vinoven (Chulev &amp; Luka Edit)" />
                       <div class="overlay">
-                        <span>HouseCast #6</span>
+                        <span>Ne sum Vinoven (Chulev &amp; Luka Edit)</span>
                       </div>
                     </a>
                   </div>
                 </li>
                 <li data-groups='["djsets"]'>
                   <div class="inner">
-                    <a href="https://www.youtube.com/watch?v=h90CR0N-Qzs&t=1414s" target="_blank">
-                      <img src="img/portfolio/music.jpg" alt />
+                    <a href="https://www.youtube.com/watch?v=anneaPls4xo" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Samoodbrana (Chulev Edit)" />
                       <div class="overlay">
-                        <span>HouseCast #7</span>
+                        <span>Samoodbrana (Chulev Edit)</span>
                       </div>
                     </a>
                   </div>
                 </li>
                 <li data-groups='["djsets"]'>
                   <div class="inner">
-                    <a href="https://www.youtube.com/watch?v=YvKyaDZus9k" target="_blank">
-                      <img src="img/portfolio/music.jpg" alt />
+                    <a href="https://www.youtube.com/watch?v=ByYdTTEOvUA" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chulev - Plavo Nebo" />
+                      <div class="overlay">
+                        <span>Chulev - Plavo Nebo</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=ebteEqDn6mA" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chulev - For the Love of Loops" />
+                      <div class="overlay">
+                        <span>Chulev - For the Love of Loops</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=CTDnaTyFeXk" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chulev - Scheming" />
+                      <div class="overlay">
+                        <span>Chulev - Scheming</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=Y-Sws6GX7l8" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Past is Practice (Chulev Edit)" />
+                      <div class="overlay">
+                        <span>Past is Practice (Chulev Edit)</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=gLnaW3sw0KA" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Ramses (Lost Miracle) - Unreleased" />
+                      <div class="overlay">
+                        <span>Ramses (Lost Miracle) - Unreleased</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=h90CR0N-Qzs" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chulev - HouseCast #7" />
+                      <div class="overlay">
+                        <span>Chulev - HouseCast #7</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=YvKyaDZus9k" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Robbie Williams - Feel (Chulev edit)" />
                       <div class="overlay">
                         <span>Robbie Williams - Feel (Chulev edit)</span>
                       </div>
@@ -930,15 +941,106 @@
                 </li>
                 <li data-groups='["djsets"]'>
                   <div class="inner">
-                    <a href="https://www.youtube.com/watch?v=Y-Sws6GX7l8&list=PLmFEp0jtDETxB5XxkETxT7tacKVQbSTkg" target="_blank">
-                      <img src="img/portfolio/music.jpg" alt />
+                    <a href="https://www.youtube.com/watch?v=mp9TGyV38sU" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chulev - HouseCast #6" />
                       <div class="overlay">
-                        <span>TGIP - EP</span>
+                        <span>Chulev - HouseCast #6</span>
                       </div>
                     </a>
                   </div>
                 </li>
-              </ul>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=w1yy5408TzU" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chulev - HouseCast #5" />
+                      <div class="overlay">
+                        <span>Chulev - HouseCast #5</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=gCsVe1kOtEI" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chulev - HouseCast #4 (Special Selection)" />
+                      <div class="overlay">
+                        <span>Chulev - HouseCast #4 (Special Selection)</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=YSEZI2rrLuY" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chulev - HouseCast #3" />
+                      <div class="overlay">
+                        <span>Chulev - HouseCast #3</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=frEdMxQeqaU" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chulev - TechnoCast #1" />
+                      <div class="overlay">
+                        <span>Chulev - TechnoCast #1</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=MDJfldLxJxE" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chulev - HouseCast #2" />
+                      <div class="overlay">
+                        <span>Chulev - HouseCast #2</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=k8FGRAJ9Sbg" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chulev - HouseCast #1" />
+                      <div class="overlay">
+                        <span>Chulev - HouseCast #1</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=JtXf6U21xHk" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Chris Luno - Bid Batch (Chulev Edit)" />
+                      <div class="overlay">
+                        <span>Chris Luno - Bid Batch (Chulev Edit)</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=frq2x2c5bPs" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Niki-Outside(Deephouse Remix)" />
+                      <div class="overlay">
+                        <span>Niki-Outside(Deephouse Remix)</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+                <li data-groups='["djsets"]'>
+                  <div class="inner">
+                    <a href="https://www.youtube.com/watch?v=V6u61EFD870" target="_blank" rel="noopener noreferrer">
+                      <img src="img/portfolio/music.jpg" alt="Niki-In the cold, cold night (by TWS/Claptone)" />
+                      <div class="overlay">
+                        <span>Niki-In the cold, cold night (by TWS/Claptone)</span>
+                      </div>
+                    </a>
+                  </div>
+                </li>
+
+</ul>
             </div>
           </div>
         </section>
