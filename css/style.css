@@ -1162,130 +1162,6 @@ body.section-switching.up .animation-block{
 
 
 /*=======================================================
-    Preloader
-=======================================================*/
-#preloader {
-    position: fixed;
-    top: 0;
-    left: 0;
-    height: 100%;
-    width: 100%;
-    z-index: 999;
-    /* Increase transition duration and remove delay */
-    -webkit-transition: all 1.5s ease;
-    -moz-transition: all 1.5s ease;
-    transition: all 1.5s ease;
-}
-#preloader > .left,
-#preloader > .right {
-    position: absolute;
-    top: 0;
-    width: 50%;
-    height: 100%;
-    background: #f0f0f0c2;
-    overflow: hidden;
-    z-index: 99;
-    /* Increase transition duration and remove delay */
-    -webkit-transition: all 1.5s ease;
-    -moz-transition: all 1.5s ease;
-    transition: all 1.5s ease;
-}
-#preloader > .left {
-    left: 0;
-}
-#preloader > .right {
-    right: 0;
-}
-body.loaded #preloader {
-    visibility: hidden;
-}
-body.loaded #preloader > .left {
-    left: -50%;
-}
-body.loaded #preloader > .right {
-    right: -50%;
-}
-body.loaded #preloader > .left,
-body.loaded #preloader > .right,
-body.loaded #preloader .loader {
-    opacity: 0;
-    visibility: hidden;
-}
-
-.loader{
-    height:140px;
-    width:140px;
-    border:solid 4px #FFF;
-    border-top-color:#000;
-    border-right-color:#000;
-    border-radius:50%;
-    position:absolute;
-    top:50%;
-    right:0;
-    left:0;
-    margin:auto;
-    margin-top:-70px;
-    transition:all .3s ease;
-    z-index:199;
-    -webkit-animation:loader 2s infinite linear;
-    -moz-animation:loader 2s infinite linear;
-    animation:loader 2s infinite linear;
-}
-.loader:before,
-.loader:after{
-    content: ' ';
-    position:absolute;
-    border:inherit;
-    border-radius:50%;
-}
-.loader:before{
-    left:15px;
-    top:15px;
-    bottom:15px;
-    right:15px;
-    opacity:.5;
-    -webkit-animation: loader 3s infinite linear;
-    -moz-animation: loader 3s infinite linear;
-    animation: loader 3s infinite linear;
-}
-.loader:after{
-    left:30px;
-    right:30px;
-    top:30px;
-    bottom:30px;
-    opacity:.25;
-    -webkit-animation: loader 1.5s infinite linear;
-    -moz-animation: loader 1.5s infinite linear;
-    animation: loader 1.5s infinite linear;
-}
-@-webkit-keyframes loader{
-    0%{
-        transform:rotate(0deg);
-    }
-    100%{
-        transform:rotate(360deg);
-    }
-}
-@-moz-keyframes loader{
-    0%{
-        transform:rotate(0deg);
-    }
-    100%{
-        transform:rotate(360deg);
-    }
-}
-@keyframes loader{
-    0%{
-        transform:rotate(0deg);
-    }
-    100%{
-        transform:rotate(360deg);
-    }
-}
-
-
-
-/*=======================================================
     Responsive CSS
 =======================================================*/
 @media(max-width:992px){
@@ -1354,5 +1230,84 @@ body.loaded #preloader .loader {
     .section-block{
         padding:40px;
         padding-top:0;
+    }
+}
+
+/* Profile portrait and research portfolio cards */
+.intro-portrait{
+    display:block;
+    width:160px;
+    height:160px;
+    object-fit:cover;
+    border-radius:50%;
+    margin:0 auto 24px;
+    border:2px solid rgba(255,255,255,.7);
+}
+.intro-text > .intro-role{
+    font-size:17px;
+    line-height:1.6;
+    letter-spacing:1px;
+    margin-top:18px;
+}
+.portfolio-caption{
+    padding:16px 12px 20px;
+    background:#FFF;
+}
+.portfolio-caption h3{
+    font-size:18px;
+    line-height:1.4;
+    margin:0 0 8px;
+    overflow-wrap:anywhere;
+}
+.portfolio-caption p{
+    font-size:14px;
+    line-height:1.5;
+    color:#555;
+    margin:4px 0 0;
+}
+.portfolio-caption a:hover{
+    color:#333;
+}
+@media(max-width:550px){
+    .intro-portrait{
+        width:112px;
+        height:112px;
+        margin-bottom:18px;
+    }
+    .intro-text > .intro-role{
+        font-size:15px;
+        letter-spacing:0;
+    }
+    .intro-text > .intro-btns{
+        margin-top:24px;
+    }
+}
+
+.portfolio-items .research-card > .inner > a{
+    display:block;
+    position:relative;
+}
+
+.portfolio-filters{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:flex-start;
+    gap:12px 24px;
+}
+.portfolio-filters > li{
+    margin:0;
+}
+.portfolio-filters > li > a{
+    padding:8px 0;
+    margin:0;
+    line-height:1.5;
+}
+@media(max-width:550px){
+    .portfolio-filters{
+        gap:8px 18px;
+    }
+    .portfolio-filters > li > a{
+        font-size:14px;
+        letter-spacing:2px;
     }
 }
