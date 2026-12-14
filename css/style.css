@@ -1233,7 +1233,7 @@ body.section-switching.up .animation-block{
     }
 }
 
-/* Profile portrait and research portfolio cards */
+/* Profile portrait */
 .intro-portrait{
     display:block;
     width:160px;
@@ -1243,71 +1243,16 @@ body.section-switching.up .animation-block{
     margin:0 auto 24px;
     border:2px solid rgba(255,255,255,.7);
 }
-.intro-text > .intro-role{
-    font-size:17px;
-    line-height:1.6;
-    letter-spacing:1px;
-    margin-top:18px;
-}
-.portfolio-caption{
-    padding:16px 12px 20px;
-    background:#FFF;
-}
-.portfolio-caption h3{
-    font-size:18px;
-    line-height:1.4;
-    margin:0 0 8px;
-    overflow-wrap:anywhere;
-}
-.portfolio-caption p{
-    font-size:14px;
-    line-height:1.5;
-    color:#555;
-    margin:4px 0 0;
-}
-.portfolio-caption a:hover{
-    color:#333;
-}
 @media(max-width:550px){
     .intro-portrait{
         width:112px;
         height:112px;
         margin-bottom:18px;
     }
-    .intro-text > .intro-role{
-        font-size:15px;
-        letter-spacing:0;
-    }
-    .intro-text > .intro-btns{
-        margin-top:24px;
-    }
 }
-
-.portfolio-items .research-card > .inner > a{
-    display:block;
-    position:relative;
-}
-
+/* Keep wrapped portfolio filter links from overlapping. */
 .portfolio-filters{
     display:flex;
     flex-wrap:wrap;
-    align-items:flex-start;
-    gap:12px 24px;
-}
-.portfolio-filters > li{
-    margin:0;
-}
-.portfolio-filters > li > a{
-    padding:8px 0;
-    margin:0;
-    line-height:1.5;
-}
-@media(max-width:550px){
-    .portfolio-filters{
-        gap:8px 18px;
-    }
-    .portfolio-filters > li > a{
-        font-size:14px;
-        letter-spacing:2px;
-    }
+    row-gap:30px;
 }
