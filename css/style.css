@@ -1237,21 +1237,22 @@ body.section-switching.up .animation-block{
 .portrait-frame{
     position:relative;
     isolation:isolate;
-    width:188px;
-    padding:8px;
+    width:190px;
+    padding:4px;
     margin:0 auto 28px;
-    border:1px solid rgba(255,255,255,.2);
-    border-radius:28px;
-    background:linear-gradient(145deg,#565656,#171717 58%,#303030);
-    box-shadow:0 28px 48px rgba(0,0,0,.6),0 8px 18px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.25);
+    border:1px solid rgba(255,255,255,.14);
+    border-radius:30px;
+    background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.035));
+    box-shadow:0 20px 42px rgba(0,0,0,.4),0 5px 16px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.15);
 }
 .portrait-frame:before{
     content:'';
     position:absolute;
-    inset:-36px;
+    inset:-22px;
     z-index:-1;
-    border-radius:50%;
-    background:radial-gradient(ellipse at 50% 40%,rgba(255,255,255,.1),transparent 68%);
+    border-radius:inherit;
+    background:radial-gradient(ellipse at 50% 40%,rgba(255,255,255,.12),rgba(255,255,255,.035) 44%,transparent 72%);
+    filter:blur(20px);
     pointer-events:none;
 }
 .intro-portrait{
@@ -1260,58 +1261,37 @@ body.section-switching.up .animation-block{
     height:auto;
     aspect-ratio:1;
     object-fit:cover;
-    border-radius:20px;
-    border:1px solid rgba(255,255,255,.45);
+    border-radius:25px;
 }
 @media(max-width:550px){
     .portrait-frame{
         width:148px;
-        padding:6px;
+        padding:3px;
         margin-bottom:22px;
-        border-radius:23px;
+        border-radius:25px;
     }
     .intro-portrait{
-        border-radius:16px;
+        border-radius:21px;
     }
 }
-/* Opening curtain: runs independently of scripts, images, and window.load. */
+/* Short opening wipe with the same direction, grey, and easing as section transitions. */
 .entry-curtain{
     position:fixed;
     inset:0;
     z-index:9999;
     pointer-events:none;
-    animation:entry-curtain-dismiss 0s linear .62s forwards;
-}
-.entry-curtain:before,
-.entry-curtain:after{
-    content:'';
-    position:absolute;
-    top:0;
-    bottom:0;
-    width:50.1%;
-    background:#151515;
-    animation-duration:.56s;
-    animation-delay:.04s;
-    animation-timing-function:cubic-bezier(.22,1,.36,1);
-    animation-fill-mode:both;
+    animation:entry-curtain-dismiss 0s linear .7s forwards;
 }
 .entry-curtain:before{
-    left:0;
-    border-right:1px solid rgba(255,255,255,.08);
-    animation-name:entry-curtain-left;
+    content:'';
+    position:absolute;
+    inset:0;
+    background:#808080;
+    animation:entry-curtain-reveal .68s cubic-bezier(.785,.135,.15,.86) both;
 }
-.entry-curtain:after{
-    right:0;
-    border-left:1px solid rgba(255,255,255,.08);
-    animation-name:entry-curtain-right;
-}
-@keyframes entry-curtain-left{
-    from{transform:translateX(0);}
-    to{transform:translateX(-101%);}
-}
-@keyframes entry-curtain-right{
-    from{transform:translateX(0);}
-    to{transform:translateX(101%);}
+@keyframes entry-curtain-reveal{
+    from{transform:translate3d(0,0,0);}
+    to{transform:translate3d(0,-101%,0);}
 }
 @keyframes entry-curtain-dismiss{
     to{visibility:hidden;}
